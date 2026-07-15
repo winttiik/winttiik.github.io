@@ -21,13 +21,31 @@ const GITHUB_URL  = "https://github.com/" + GITHUB_USER;
 */
 const PROJECTS = [
   {
-    title: "Gift Sniper",
-    desc: "Telegram-подарки: арбитражный сканер (nftbot) и мини-апп снайпер. Ловит и сравнивает цены NFT-подарков в реальном времени.",
-    tags: ["Python", "FastAPI", "React", "TypeScript"],
+    title: "Gift Sniper — Mini App",
+    desc: "Telegram Mini App для арбитража подарков: ловит лоты дешевле флора на другом маркете и показывает готовые к перепродаже сделки. Живой веб-интерфейс прямо в Telegram.",
+    tags: ["Python", "FastAPI", "React", "TypeScript", "Tailwind"],
+    type: "web",
+    image: "assets/gifts.png",
+    repo: GITHUB_URL + "/gift-sniper/tree/main/gift-sniper",
+    demo: null,
+  },
+  {
+    title: "NFT-сканер (nftbot)",
+    desc: "Арбитражный сканер-алертер Telegram-подарков на Python/asyncio: следит за флорами маркетов в реальном времени и присылает алерты о выгодных лотах.",
+    tags: ["Python", "asyncio", "Telegram"],
     type: "bot",
-    image: null, // положи скрин в assets/ и укажи путь, напр. "assets/gift-sniper.png"
+    image: "assets/scanner.png",
     repo: GITHUB_URL + "/gift-sniper",
     demo: null,
+  },
+  {
+    title: "Портфолио-сайт",
+    desc: "Этот самый сайт — моё минималистичное портфолио на чистом HTML/CSS/JS. Адаптив под телефон, анимации, живые часы и переключение RU/EN, без единой библиотеки.",
+    tags: ["HTML", "CSS", "JavaScript"],
+    type: "web",
+    image: null, // здесь красивая заглушка с инициалами
+    repo: GITHUB_URL + "/winttiik.github.io",
+    demo: "https://winttiikk.duckdns.org",
   },
   // Новые репозитории добавляй сюда такими же блоками ↑
 ];
