@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Винтик — full-stack разработчик и vibe-coder. Портфолио, проекты и контакты." />
+  <meta name="author" content="Винтик" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Винтик — Full-stack разработчик" />
+  <meta property="og:description" content="Full-stack разработчик и vibe-coder. Python, FastAPI, React, TypeScript. Смотри мои работы." />
+  <meta property="og:type" content="website" />
+
+  <title>Винтик — Full-stack разработчик</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='monospace'>В</text></svg>" />
+</head>
+<body>
+  <!-- animated background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__brand" data-scroll>
+        <span class="nav__brand-mark">В</span>
+        <span class="nav__brand-text">Винти<span class="accent">к</span></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Основная навигация">
+        <a href="#projects" data-scroll data-i18n="nav.projects">Проекты</a>
+        <a href="#skills" data-scroll data-i18n="nav.skills">Навыки</a>
+        <a href="#about" data-scroll data-i18n="nav.about">Обо мне</a>
+        <a href="#contact" data-scroll data-i18n="nav.contact">Контакты</a>
+      </nav>
+
+      <div class="nav__meta">
+        <span class="nav__date" id="clockDate">—</span>
+        <span class="nav__sep">|</span>
+        <span class="nav__clock" id="clockTime">--:--:--</span>
+        <button class="nav__lang" id="langToggle" type="button" aria-label="Сменить язык">
+          <span class="dot"></span><span id="langLabel">RU</span>
+        </button>
+      </div>
+
+      <button class="nav__burger" id="burger" type="button" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__inner">
+      <p class="hero__eyebrow reveal" data-i18n="hero.eyebrow">// vibe-coder · full-stack</p>
+      <h1 class="hero__title reveal">
+        <span data-i18n="hero.hi">Привет, я</span> <span class="hero__name" data-i18n="hero.name">Винтик.</span><br />
+        <span data-i18n="hero.role">Full-stack разработчик.</span>
+      </h1>
+      <p class="hero__sub reveal" data-i18n="hero.sub">
+        Я 16-летний full-stack разработчик, специализирующийся на создании
+        быстрых и надёжных веб-платформ. Пишу фронтенд на TS, Vue и Nuxt,
+        а бэкенд — на TS под Bun. Люблю чистый код и вайб.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="#projects" class="btn btn--primary" data-scroll>
+          <svg viewBox="0 0 24 24" class="ic"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          <span data-i18n="hero.cta.works">Мои работы</span>
+        </a>
+        <a href="#" class="btn btn--ghost" id="githubBtn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" class="ic"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="#contact" class="btn btn--ghost" data-scroll>
+          <svg viewBox="0 0 24 24" class="ic"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          <span data-i18n="hero.cta.contact">Связаться со мной</span>
+        </a>
+      </div>
+
+    </div>
+
+    <a href="#projects" class="hero__scroll" data-scroll aria-label="Прокрутить вниз">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="section__head reveal">
+      <p class="section__kicker" data-i18n="projects.kicker">01 — Портфолио</p>
+      <h2 class="section__title" data-i18n="projects.title">Мои работы</h2>
+      <p class="section__desc" data-i18n="projects.desc">Подборка проектов, которые я собрал. Реальные репозитории подтянутся с GitHub.</p>
+    </div>
+
+    <div class="filters reveal" id="filters" role="tablist"></div>
+
+    <div class="projects-grid" id="projectsGrid">
+      <!-- cards injected by js/main.js -->
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section--alt" id="skills">
+    <div class="section__head reveal">
+      <p class="section__kicker" data-i18n="skills.kicker">02 — Стек</p>
+      <h2 class="section__title" data-i18n="skills.title">Навыки</h2>
+      <p class="section__desc" data-i18n="skills.desc">Инструменты, с которыми я работаю каждый день.</p>
+    </div>
+    <div class="skills-grid" id="skillsGrid">
+      <!-- injected by js/main.js -->
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="about">
+      <div class="about__text reveal">
+        <p class="section__kicker" data-i18n="about.kicker">03 — Обо мне</p>
+        <h2 class="section__title" data-i18n="about.title">Немного о себе</h2>
+        <p data-i18n="about.p1">
+          Мне 16, и я вайб-кодер: беру идею и довожу её до рабочего продукта.
+          За плечами уже десятки собранных проектов — от небольших ботов до
+          полноценных веб-платформ.
+        </p>
+        <p data-i18n="about.p2">
+          Фронтенд пишу на TypeScript с Vue и Nuxt, бэкенд — на TS под Bun.
+          Ценю скорость, чистоту кода и хороший UX. Всегда открыт к интересным
+          задачам и коллаборациям.
+        </p>
+        <a href="#contact" class="btn btn--primary" data-scroll>
+          <span data-i18n="about.cta">Давай поработаем</span>
+        </a>
+      </div>
+      <div class="about__card reveal">
+        <div class="about__card-row"><span>Имя</span><b>Винтик</b></div>
+        <div class="about__card-row"><span data-i18n="about.field.role">Роль</span><b>Full-stack dev</b></div>
+        <div class="about__card-row"><span data-i18n="about.field.stack">Стек</span><b>Python · FastAPI · React · TS</b></div>
+        <div class="about__card-row"><span data-i18n="about.field.status">Статус</span><b class="status"><span class="status__dot"></span><span data-i18n="about.field.open">Открыт к заказам</span></b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section--alt" id="contact">
+    <div class="section__head reveal">
+      <p class="section__kicker" data-i18n="contact.kicker">04 — Контакты</p>
+      <h2 class="section__title" data-i18n="contact.title">Связаться со мной</h2>
+      <p class="section__desc" data-i18n="contact.desc">Есть идея или проект? Напиши — отвечаю быстро.</p>
+    </div>
+
+    <div class="contact-grid" id="contactGrid">
+      <!-- injected by js/main.js -->
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__brand">Винти<span class="accent">к</span></span>
+      <span class="footer__copy">© <span id="year">2026</span> — <span data-i18n="footer.made">собрано с вайбом</span></span>
+      <a href="#hero" class="footer__top" data-scroll data-i18n="footer.top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
