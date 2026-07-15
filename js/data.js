@@ -73,7 +73,7 @@ const SKILLS = [
    type: "email" | "github" | "telegram" | "discord" | "link"
 */
 const CONTACTS = [
-  { type: "email",    label: "Почта",    value: "metrowinttiik@gmail.com", href: "mailto:metrowinttiik@gmail.com" },
+  { type: "email",    label: "Почта",    value: "winttiik@gmail.com", href: "mailto:winttiik@gmail.com" },
   { type: "telegram", label: "Telegram", value: "@winttiik",               href: "https://t.me/winttiik" },
   { type: "github",   label: "GitHub",   value: "@" + GITHUB_USER,         href: GITHUB_URL },
 ];
