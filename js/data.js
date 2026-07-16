@@ -47,16 +47,41 @@ const PROJECTS = [
     repo: GITHUB_URL + "/winttiik.github.io",
     demo: "https://winttiikk.duckdns.org",
   },
+  {
+    title: "NOIR — стритвир-бренд",
+    desc: "Концепт интернет-магазина монохромного стритвира: витрина товаров, корзина, адаптив, анимации. Демо-проект.",
+    tags: ["HTML", "CSS", "JavaScript", "UI"],
+    type: "web",
+    image: "assets/demo-noir.svg",
+    repo: GITHUB_URL + "/winttiik.github.io/tree/main/demos/noir",
+    demo: "https://winttiikk.duckdns.org/demos/noir/",
+  },
+  {
+    title: "ATELIER — fashion store",
+    desc: "Светлый минималистичный магазин одежды: editorial-вёрстка, serif-типографика, каталог. Демо-проект.",
+    tags: ["HTML", "CSS", "JavaScript", "UI"],
+    type: "web",
+    image: "assets/demo-atelier.svg",
+    repo: GITHUB_URL + "/winttiik.github.io/tree/main/demos/atelier",
+    demo: "https://winttiikk.duckdns.org/demos/atelier/",
+  },
+  {
+    title: "ВЕРВА — укр. streetwear",
+    desc: "Концепт украинского бренда одежды с орнаментами-вышивкой: витрина, корзина, украинский язык. Демо-проект.",
+    tags: ["HTML", "CSS", "JavaScript", "UI"],
+    type: "web",
+    image: "assets/demo-verva.svg",
+    repo: GITHUB_URL + "/winttiik.github.io/tree/main/demos/verva",
+    demo: "https://winttiikk.duckdns.org/demos/verva/",
+  },
   // Новые репозитории добавляй сюда такими же блоками ↑
 ];
 
 /* ---- ФИЛЬТРЫ проектов (показываются, если проектов много) ---- */
 const FILTERS = [
-  { id: "all",     label: "Все" },
-  { id: "web",     label: "Веб" },
-  { id: "backend", label: "Бэкенд" },
-  { id: "bot",     label: "Боты" },
-  { id: "tool",    label: "Инструменты" },
+  { id: "all", label: "Все" },
+  { id: "web", label: "Сайты · апы" },
+  { id: "bot", label: "Боты" },
 ];
 
 /* ---- НАВЫКИ ---- */
@@ -92,9 +117,10 @@ const I18N = {
     "projects.desc": "Проекты, которые я собрал. Всё лежит на GitHub — заходи, смотри код.",
     "skills.kicker": "02 — Стек", "skills.title": "Навыки", "skills.desc": "Инструменты, с которыми я работаю каждый день.",
     "about.kicker": "03 — Обо мне", "about.title": "Немного о себе",
-    "about.p1": "Я вайб-кодер: беру идею и довожу её до рабочего продукта. Собираю Telegram-инструменты, мини-аппы и веб-приложения — от сканеров и ботов до полноценных интерфейсов.",
+    "about.p1": "Меня зовут Вадим, мне 17, живу в Украине. Я вайб-кодер: беру идею и довожу её до рабочего продукта — Telegram-боты, мини-аппы и веб-приложения, от сканеров до полноценных интерфейсов.",
     "about.p2": "Бэкенд пишу на Python с FastAPI, фронтенд — на React и TypeScript. Ценю скорость, чистый код и хороший UX. Всегда открыт к интересным задачам и коллаборациям.",
     "about.cta": "Давай поработаем",
+    "about.field.name": "Имя", "about.field.age": "Возраст", "about.field.loc": "Локация", "about.field.ua": "Украина 🇺🇦",
     "about.field.role": "Роль", "about.field.stack": "Стек", "about.field.status": "Статус", "about.field.open": "Открыт к заказам",
     "contact.kicker": "04 — Контакты", "contact.title": "Связаться со мной", "contact.desc": "Есть идея или проект? Напиши — отвечаю быстро.",
     "footer.made": "собрано с вайбом", "footer.top": "Наверх ↑",
@@ -110,9 +136,10 @@ const I18N = {
     "projects.desc": "Projects I've built. It's all on GitHub — come check out the code.",
     "skills.kicker": "02 — Stack", "skills.title": "Skills", "skills.desc": "The tools I work with every day.",
     "about.kicker": "03 — About", "about.title": "A bit about me",
-    "about.p1": "I'm a vibe-coder: I take an idea and ship it as a working product. I build Telegram tools, mini apps and web apps — from scanners and bots to full interfaces.",
+    "about.p1": "My name is Vadim, I'm 17 and based in Ukraine. I'm a vibe-coder: I take an idea and ship it as a working product — Telegram bots, mini apps and web apps, from scanners to full interfaces.",
     "about.p2": "I write backend in Python with FastAPI, and frontend in React and TypeScript. I value speed, clean code and good UX. Always open to interesting work and collaborations.",
     "about.cta": "Let's work together",
+    "about.field.name": "Name", "about.field.age": "Age", "about.field.loc": "Location", "about.field.ua": "Ukraine 🇺🇦",
     "about.field.role": "Role", "about.field.stack": "Stack", "about.field.status": "Status", "about.field.open": "Open to work",
     "contact.kicker": "04 — Contact", "contact.title": "Get in touch", "contact.desc": "Got an idea or a project? Drop me a line — I reply fast.",
     "footer.made": "built with vibe", "footer.top": "Back to top ↑",

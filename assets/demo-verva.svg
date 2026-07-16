@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Arial, Helvetica, sans-serif">
+  <rect width="640" height="400" fill="#14110c"/>
+  <rect x="16" y="16" width="608" height="368" fill="none" stroke="#d8a24a" stroke-opacity="0.3"/>
+  <!-- embroidery band -->
+  <g>
+    <g fill="#d8a24a"><path d="M40 40l10 10-10 10-10-10z" transform="translate(0,0)"/></g>
+  </g>
+  <g id="stitch">
+    <g transform="translate(40,44)">
+      <g fill="#d8a24a"><path d="M0 8l8-8 8 8-8 8z"/></g>
+    </g>
+  </g>
+  <g fill="#d8a24a">
+    <path d="M40 52l9-9 9 9-9 9zM76 52l9-9 9 9-9 9zM112 52l9-9 9 9-9 9zM148 52l9-9 9 9-9 9zM184 52l9-9 9 9-9 9zM220 52l9-9 9 9-9 9zM256 52l9-9 9 9-9 9zM292 52l9-9 9 9-9 9zM328 52l9-9 9 9-9 9zM364 52l9-9 9 9-9 9zM400 52l9-9 9 9-9 9zM436 52l9-9 9 9-9 9zM472 52l9-9 9 9-9 9zM508 52l9-9 9 9-9 9zM544 52l9-9 9 9-9 9zM580 52l9-9 9 9-9 9z"/>
+  </g>
+  <g fill="#3a5f9e">
+    <path d="M58 52l9-9 9 9-9 9zM94 52l9-9 9 9-9 9zM130 52l9-9 9 9-9 9zM166 52l9-9 9 9-9 9zM202 52l9-9 9 9-9 9zM238 52l9-9 9 9-9 9zM274 52l9-9 9 9-9 9zM310 52l9-9 9 9-9 9zM346 52l9-9 9 9-9 9zM382 52l9-9 9 9-9 9zM418 52l9-9 9 9-9 9zM454 52l9-9 9 9-9 9zM490 52l9-9 9 9-9 9zM526 52l9-9 9 9-9 9zM562 52l9-9 9 9-9 9z"/>
+  </g>
+  <g transform="translate(430,120)" stroke="#f2e9d8" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M40 30l-28 16 12 28 16-8v76h80V82l16 8 12-28-28-16-12 12H52z"/>
+    <path d="M60 30c0 12 8 20 20 20s20-8 20-20"/>
+  </g>
+  <text x="48" y="238" font-size="120" font-weight="900" fill="#d8a24a" letter-spacing="6">ВЕРВА</text>
+  <text x="52" y="278" font-size="17" fill="#a99a80" letter-spacing="5">СУЧАСНИЙ УКРАЇНСЬКИЙ ОДЯГ</text>
+  <text x="48" y="356" font-size="15" fill="#cdbf9f" letter-spacing="2">STREETWEAR · ЗРОБЛЕНО В УКРАЇНІ 🇺🇦</text>
+</svg>

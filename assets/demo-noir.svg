@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Arial, Helvetica, sans-serif">
+  <rect width="640" height="400" fill="#0a0a0a"/>
+  <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+    <path d="M-40 400L200 0M40 400L280 0M120 400L360 0M200 400L440 0M280 400L520 0M360 400L600 0M440 400L680 0"/>
+  </g>
+  <rect x="16" y="16" width="608" height="368" fill="none" stroke="#ffffff" stroke-opacity="0.15"/>
+  <g transform="translate(430,90)" stroke="#eaeaea" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M40 30l-28 16 12 28 16-8v76h80V82l16 8 12-28-28-16-12 12H52z"/>
+    <path d="M60 30c0 12 8 20 20 20s20-8 20-20"/>
+  </g>
+  <text x="48" y="210" font-size="130" font-weight="900" fill="#ffffff" letter-spacing="4">NOIR</text>
+  <text x="52" y="250" font-size="18" fill="#8c8c8c" letter-spacing="7">FW26 — ESSENTIALS</text>
+  <text x="48" y="352" font-size="15" fill="#c9c9c9" letter-spacing="3">MONOCHROME STREETWEAR</text>
+  <text x="592" y="352" font-size="13" fill="#5a5a5a" text-anchor="end" letter-spacing="2">CONCEPT STORE</text>
+</svg>
