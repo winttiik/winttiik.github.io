@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SODA — wear the fun</title>
+<meta name="description" content="SODA — bright, loud, everyday fits. Concept store (demo)." />
+<style>
+  :root{--bg:#fff8f0;--ink:#161215;--mut:#7c7480;--pink:#ff3d81;--blue:#2f6bff;--lime:#c6f832;--yellow:#ffd230;--purple:#7b3ff2;--card:#fff}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden;line-height:1.5}
+  a{color:inherit;text-decoration:none}
+  .flag{position:fixed;z-index:300;bottom:12px;left:12px;background:var(--ink);color:#fff;font-size:10px;font-weight:800;letter-spacing:.05em;padding:6px 11px;border-radius:20px}
+  .flag a{color:var(--lime);text-decoration:underline}
+  .marq{background:var(--ink);color:#fff;padding:9px 0;overflow:hidden;white-space:nowrap}
+  .marq div{display:inline-block;animation:sc 18s linear infinite;font-weight:800;font-size:13px;letter-spacing:.04em}
+  .marq b{color:var(--lime);margin:0 6px}.marq span{margin:0 18px}
+  @keyframes sc{to{transform:translateX(-50%)}}
+  nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;
+    background:rgba(255,248,240,.9);backdrop-filter:blur(10px);border-bottom:3px solid var(--ink)}
+  .logo{font-weight:900;font-size:26px;letter-spacing:-.03em;color:var(--pink);font-style:italic}
+  .nlinks{display:flex;gap:20px;font-weight:700;font-size:14px}
+  .nlinks a:hover{color:var(--pink)}
+  .bag{font-weight:800;background:var(--ink);color:#fff;padding:9px 16px;border-radius:20px;font-size:13px;cursor:pointer}
+  .burger{display:none;font-size:22px;background:none;border:0;cursor:pointer}
+  /* hero */
+  .hero{padding:56px 24px 40px;max-width:1200px;margin:0 auto;text-align:center;position:relative}
+  .blob{position:absolute;border-radius:50%;filter:blur(6px);opacity:.85;z-index:0}
+  .b1{width:120px;height:120px;background:var(--yellow);top:20px;left:8%}
+  .b2{width:90px;height:90px;background:var(--blue);bottom:0;right:12%}
+  .b3{width:70px;height:70px;background:var(--lime);top:40px;right:26%}
+  .hero h1{position:relative;font-size:clamp(2.8rem,10vw,6.5rem);font-weight:900;line-height:.92;letter-spacing:-.03em;z-index:1}
+  .hero h1 em{font-style:italic;color:var(--pink)}
+  .hero h1 u{text-decoration:none;color:var(--blue)}
+  .hero p{position:relative;z-index:1;color:var(--mut);font-weight:600;margin:18px auto 0;max-width:420px}
+  .hero .cta{position:relative;z-index:1;display:inline-block;margin-top:24px;background:var(--ink);color:#fff;font-weight:800;
+    padding:16px 32px;border-radius:30px;font-size:15px;transition:transform .15s}
+  .hero .cta:hover{transform:translateY(-3px) rotate(-1deg)}
+  /* chips */
+  .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:10px 24px 6px}
+  .chip{border:2px solid var(--ink);border-radius:20px;padding:7px 16px;font-weight:700;font-size:13px;cursor:pointer;background:#fff;transition:.15s}
+  .chip:hover,.chip.on{background:var(--ink);color:#fff}
+  /* grid */
+  .wrap{max-width:1200px;margin:0 auto;padding:30px 20px 60px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+  .card{background:var(--card);border:2px solid var(--ink);border-radius:16px;overflow:hidden;transition:.18s;position:relative}
+  .card:hover{transform:translateY(-5px);box-shadow:6px 8px 0 var(--ink)}
+  .ph{aspect-ratio:1/1.05;display:grid;place-items:center;position:relative}
+  .ph svg{width:66%}
+  .badge{position:absolute;top:10px;left:10px;font-weight:800;font-size:11px;padding:4px 9px;border-radius:12px;z-index:2}
+  .badge.new{background:var(--lime);color:#161215}.badge.sale{background:var(--pink);color:#fff}
+  .heart{position:absolute;top:10px;right:12px;font-size:16px;cursor:pointer;opacity:.6}.heart:hover{opacity:1}
+  .meta{padding:12px 14px 16px;border-top:2px solid var(--ink)}
+  .nm{font-weight:800;font-size:15px}
+  .ds{color:var(--mut);font-size:12px;font-weight:600;margin-top:2px}
+  .bot{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+  .pr{font-weight:900;font-size:16px}.pr s{color:var(--mut);font-weight:600;font-size:12px;margin-right:5px}
+  .add{background:var(--blue);color:#fff;font-weight:800;border:0;border-radius:14px;padding:9px 14px;font-size:12px;cursor:pointer;font-family:inherit;transition:.15s}
+  .add:hover{background:var(--purple)}
+  .drops{background:var(--ink);color:#fff;text-align:center;padding:60px 24px;margin-top:10px}
+  .drops h3{font-size:clamp(1.8rem,5vw,3rem);font-weight:900;letter-spacing:-.02em}
+  .drops h3 em{color:var(--lime);font-style:italic}
+  .drops p{color:#c9c2cf;font-weight:600;max-width:440px;margin:12px auto 0}
+  footer{max-width:1200px;margin:0 auto;padding:40px 24px 90px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;font-weight:600}
+  footer .lg{font-weight:900;font-size:26px;color:var(--pink);font-style:italic}
+  footer a{display:inline-block;margin-right:14px;color:var(--ink)}
+  footer .cp{width:100%;color:var(--mut);font-size:12px;border-top:2px solid var(--ink);padding-top:16px}
+  @media(max-width:640px){.nlinks{display:none}.burger{display:block}}
+</style>
+</head>
+<body>
+<div class="flag">Demo · Винтик · <a href="https://winttiikk.duckdns.org">portfolio</a></div>
+<div class="marq"><div id="mq"></div></div>
+<nav>
+  <div class="logo">SODA</div>
+  <div class="nlinks"><a href="#shop">New</a><a href="#shop">Tops</a><a href="#shop">Denim</a><a href="#shop">Sale</a></div>
+  <button class="burger" onclick="document.querySelector('.nlinks').style.display='flex'">☰</button>
+  <div class="bag" id="bag">🛍 Bag · 0</div>
+</nav>
+
+<section class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <h1>Wear the <em>fun.</em><br>Not the <u>rules.</u></h1>
+  <p>Loud colours, comfy fits, prices that don't ruin your week. New drops every Friday.</p>
+  <a href="#shop" class="cta">Shop new in ⚡</a>
+</section>
+
+<div class="chips">
+  <div class="chip on">All</div><div class="chip">Tops</div><div class="chip">Hoodies</div><div class="chip">Denim</div><div class="chip">🔥 Sale</div>
+</div>
+
+<section class="wrap" id="shop"><div class="grid" id="grid"></div></section>
+
+<section class="drops">
+  <h3>New drop <em>every Friday</em> 🎉</h3>
+  <p>Limited runs, no restocks. Blink and it's gone. Turn on notifications so you don't cry later.</p>
+</section>
+
+<footer>
+  <div><div class="lg">SODA</div><p style="color:var(--mut);max-width:220px;margin-top:8px">Wear the fun. Everyday fits for people who don't do boring.</p></div>
+  <div><b>Shop</b><br><a href="#">New in</a><a href="#">Tops</a><a href="#">Sale</a></div>
+  <div><b>Help</b><br><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Size guide</a></div>
+  <div><b>Follow</b><br><a href="#">TikTok</a><a href="#">Insta</a></div>
+  <div class="cp">© 2026 SODA — concept store · Демо-проект · собрал Винтик</div>
+</footer>
+
+<script>
+  const S={
+    tee:c=>`<svg viewBox="0 0 100 110"><path d="M34 18L16 28l7 15 9-5v52h36V38l9 5 7-15L66 18l-8 7H42z" fill="${c}"/><path d="M42 18c0 5 3 8 8 8s8-3 8-8" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="2"/></svg>`,
+    hoodie:c=>`<svg viewBox="0 0 100 110"><path d="M30 20l-14 8 6 14 8-4v50h40V38l8 4 6-14-14-8-6 6H36z" fill="${c}"/><path d="M40 20c0 6 4 10 10 10s10-4 10-10" fill="rgba(0,0,0,.15)"/><rect x="40" y="66" width="20" height="14" rx="3" fill="rgba(0,0,0,.12)"/></svg>`,
+    jeans:c=>`<svg viewBox="0 0 100 110"><path d="M34 14h32v14l5 68H55l-5-52-5 52H29l5-68z" fill="${c}"/><path d="M34 28h32" stroke="rgba(0,0,0,.2)" stroke-width="2" fill="none"/><path d="M50 32v62" stroke="rgba(0,0,0,.12)" stroke-width="1.5" fill="none"/></svg>`,
+    cap:c=>`<svg viewBox="0 0 100 110"><path d="M24 60c0-20 12-32 26-32s26 12 26 26" fill="${c}"/><path d="M24 60h58l8 9H24z" fill="${c}"/></svg>`,
+    skirt:c=>`<svg viewBox="0 0 100 110"><path d="M34 24h32l10 64H24z" fill="${c}"/><path d="M34 24h32" stroke="rgba(0,0,0,.18)" stroke-width="3" fill="none"/></svg>`,
+    jacket:c=>`<svg viewBox="0 0 100 110"><path d="M32 18l-14 8 6 14 8-4v48h36V36l8 4 6-14-14-8-8 6-6 4-6-4z" fill="${c}"/><path d="M50 26v56" stroke="rgba(0,0,0,.18)" stroke-width="2" fill="none"/></svg>`
+  };
+  const P=[
+    {n:'Oversize Tee',d:'100% cotton',p:19,o:0,t:'tee',c:'#ff3d81',b:'new'},
+    {n:'Cloud Hoodie',d:'Brushed fleece',p:34,o:49,t:'hoodie',c:'#2f6bff',b:'sale'},
+    {n:'Baggy Jeans',d:'Rigid denim',p:42,o:0,t:'jeans',c:'#5b8def',b:''},
+    {n:'Y2K Skirt',d:'Pleated mini',p:26,o:0,t:'skirt',c:'#c6f832',b:'new'},
+    {n:'Trucker Cap',d:'6-panel',p:14,o:20,t:'cap',c:'#ffd230',b:'sale'},
+    {n:'Coach Jacket',d:'Water-repellent',p:48,o:0,t:'jacket',c:'#7b3ff2',b:''},
+    {n:'Ringer Tee',d:'Contrast trim',p:22,o:0,t:'tee',c:'#00c2a8',b:'new'},
+    {n:'Cargo Jeans',d:'Loose fit',p:44,o:0,t:'jeans',c:'#1b1f2a',b:''}
+  ];
+  const bg=['#fff0f6','#eef4ff','#f6ffe0','#fff8e0','#f3eeff','#e6fff9'];
+  document.getElementById('grid').innerHTML=P.map((x,i)=>`<article class="card">
+    <div class="ph" style="background:${bg[i%bg.length]}">
+      ${x.b?`<span class="badge ${x.b}">${x.b==='sale'?'SALE':'NEW'}</span>`:''}<span class="heart">♡</span>${S[x.t](x.c)}
+    </div>
+    <div class="meta"><div class="nm">${x.n}</div><div class="ds">${x.d}</div>
+      <div class="bot"><span class="pr">${x.o?`<s>€${x.o}</s>`:''}€${x.p}</span><button class="add">Add +</button></div>
+    </div></article>`).join('');
+  let n=0;document.getElementById('grid').addEventListener('click',e=>{
+    if(e.target.classList.contains('add')){n++;document.getElementById('bag').textContent='🛍 Bag · '+n;e.target.textContent='Added ✓';setTimeout(()=>e.target.textContent='Add +',800);}
+    if(e.target.classList.contains('heart')){e.target.textContent=e.target.textContent==='♡'?'♥':'♡';e.target.style.color='#ff3d81';}
+  });
+  document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');}));
+  const m='<span>🚚 <b>FREE SHIPPING</b> OVER €40</span><span>⚡ <b>NEW DROP FRIDAY</b></span><span>🔥 <b>UP TO -50%</b></span><span>♻️ <b>RETURNS IN 30 DAYS</b></span>';
+  document.getElementById('mq').innerHTML=m+m;
+</script>
+</body>
+</html>
